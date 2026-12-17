@@ -1,138 +1,138 @@
-,start date,end date,duration (days),traveler name,traveler age,traveler gender,traveler nationality,accommodation type,destination country,destination place
-0,2023-05-01,2023-05-08,7.0,John Smith,35.0,Male,American,Hotel,UK,London
-1,2023-06-15,2023-06-20,5.0,Jane Doe,28.0,Female,Canadian,Resort,Thailand,Phuket
-2,2023-07-01,2023-07-08,7.0,David Lee,45.0,Male,Korean,Villa,Indonesia,Bali
-3,2023-08-15,2023-08-29,14.0,Sarah Johnson,29.0,Female,British,Hotel,USA,New York
-4,2023-09-10,2023-09-17,7.0,Kim Nguyen,26.0,Female,Vietnamese,Airbnb,Japan,Tokyo
-5,2023-10-05,2023-10-10,5.0,Michael Brown,42.0,Male,American,Hotel,France,Paris
-6,2023-11-20,2023-11-30,10.0,Emily Davis,33.0,Female,Australian,Hostel,Australia,Sydney
-7,2024-01-05,2024-01-12,7.0,Lucas Santos,25.0,Male,Brazilian,Airbnb,Brazil,Rio de Janeiro
-8,2024-02-14,2024-02-21,7.0,Laura Janssen,31.0,Female,Dutch,Hotel,Netherlands,Amsterdam
-9,2024-03-10,2024-03-17,7.0,Mohammed Ali,39.0,Male,Emirati,Resort,United Arab Emirates,Dubai
-10,2024-04-01,2024-04-08,7.0,Ana Hernandez,27.0,Female,Mexican,Hotel,Mexico,Cancun
-11,2024-05-15,2024-05-22,7.0,Carlos Garcia,36.0,Male,Spanish,Airbnb,Spain,Barcelona
-12,2024-06-10,2024-06-18,8.0,Lily Wong,29.0,Female,Chinese,Resort,Hawaii,Honolulu
-13,2024-07-01,2024-07-10,9.0,Hans Mueller,48.0,Male,German,Hotel,Germany,Berlin
-14,2024-08-20,2024-08-27,7.0,Fatima Khouri,26.0,Female,Moroccan,Riad,Morocco,Marrakech
-15,2024-09-05,2024-09-12,7.0,James MacKenzie,32.0,Male,Scottish,Hotel,Scotland,Edinburgh
-16,2023-09-01,2023-09-10,9.0,Sarah Johnson,30.0,Female,American,Hotel,France,Paris
-17,2023-08-15,2023-08-25,10.0,Michael Chang,28.0,Male,Chinese,Resort,Indonesia,Bali
-18,2023-07-22,2023-07-28,6.0,Olivia Rodriguez,35.0,Female,British,Hotel,UK,London
-19,2023-10-05,2023-10-15,10.0,Kenji Nakamura,45.0,Male,Japanese,Hotel,Japan,Tokyo
-20,2023-11-20,2023-11-25,5.0,Emily Lee,27.0,Female,American,Airbnb,USA,New York
-21,2023-12-05,2023-12-12,7.0,James Wilson,32.0,Male,Australian,Hotel,Australia,Sydney
-22,2023-11-01,2023-11-08,7.0,Sofia Russo,29.0,Female,Italian,Airbnb,Italy,Rome
-23,2023-09-15,2023-09-23,8.0,Raj Patel,40.0,Male,Indian,Hostel,Thailand,Bangkok
-24,2023-12-22,2023-12-28,6.0,Lily Nguyen,24.0,Female,Vietnamese,Hotel,France,Paris
-25,2023-08-01,2023-08-10,9.0,David Kim,34.0,Male,Korean,Resort,Hawaii,Hawaii
-26,2023-10-20,2023-10-28,8.0,Maria Garcia,31.0,Female,Spanish,Hotel,Spain,Barcelona
-27,2022-05-10,2022-05-18,8.0,Alice Smith,30.0,Female,American,Hotel,Japan,Japan
-28,2022-06-15,2022-06-22,7.0,Bob Johnson,45.0,Male,Canadian,Hostel,Thailand,Thailand
-29,2022-07-02,2022-07-11,9.0,Charlie Lee,25.0,Male,Korean,Airbnb,France,France
-30,2022-08-20,2022-09-02,13.0,Emma Davis,28.0,Female,British,Hotel,Australia,Australia
-31,2022-09-05,2022-09-14,9.0,Olivia Martin,33.0,Female,Australian,Hostel,Brazil,Brazil
-32,2022-10-12,2022-10-20,8.0,Harry Wilson,20.0,Male,American,Airbnb,Greece,Greece
-33,2022-11-08,2022-11-15,7.0,Sophia Lee,37.0,Female,Canadian,Hotel,Egypt,Egypt
-34,2023-01-05,2023-01-15,10.0,James Brown,42.0,Male,British,Airbnb,Mexico,Mexico
-35,2023-02-14,2023-02-20,6.0,Mia Johnson,31.0,Female,American,Hostel,Italy,Italy
-36,2023-03-23,2023-03-31,8.0,William Davis,27.0,Male,Korean,Hotel,Spain,Spain
-37,2023-04-19,2023-04-26,7.0,Amelia Brown,38.0,Female,Australian,Airbnb,Canada,Canada
-38,2022-06-12,2022-06-19,7.0,Mia Johnson,25.0,Female,American,Hotel,France,Paris
-39,2023-01-02,2023-01-09,7.0,Adam Lee,33.0,Male,Canadian,Airbnb,Australia,Sydney
-40,2022-12-10,2022-12-18,8.0,Sarah Wong,28.0,Female,Chinese,Hostel,Japan,Tokyo
-41,2023-07-01,2023-07-08,7.0,John Smith,45.0,Male,American,Resort,Mexico,Cancun
-42,2022-11-20,2022-11-27,7.0,Maria Silva,30.0,Female,Brazilian,Hotel,Brazil,Rio de Janeiro
-43,2023-03-05,2023-03-12,7.0,Peter Brown,55.0,Male,British,Airbnb,UK,London
-44,2023-08-18,2023-08-25,7.0,Emma Garcia,27.0,Female,Spanish,Hostel,Spain,Barcelona
-45,2022-09-15,2022-09-22,7.0,Michael Davis,41.0,Male,American,Hotel,USA,New York City
-46,2023-05-01,2023-05-07,6.0,Nina Patel,29.0,Female,Indian,Airbnb,Thailand,Bangkok
-47,2022-07-10,2022-07-17,7.0,Kevin Kim,24.0,Male,Korean,Hostel,Canada,Vancouver
-48,2023-06-20,2023-06-28,8.0,Laura van den Berg,31.0,Female,Dutch,Hotel,Netherlands,Amsterdam
-49,2023-08-15,2023-08-22,7.0,Jennifer Nguyen,31.0,Female,Canadian,Hotel,France,Paris
-50,2023-10-10,2023-10-20,10.0,David Kim,25.0,Male,American,Hostel,Japan,Tokyo
-51,2023-11-05,2023-11-12,7.0,Rachel Lee,27.0,Female,South Korean,Airbnb,Australia,Sydney
-52,2023-12-24,2023-12-31,7.0,Jessica Wong,28.0,Female,Canadian,Hotel,USA,New York
-53,2024-01-15,2024-01-24,9.0,Felipe Almeida,30.0,Male,Brazilian,Airbnb,Brazil,Rio de Janeiro
-54,2024-02-01,2024-02-09,8.0,Nisa Patel,23.0,Female,Indian,Hostel,Thailand,Bangkok
-55,2024-03-15,2024-03-23,8.0,Ben Smith,35.0,Male,British,Hotel,UK,London
-56,2024-04-05,2024-04-13,8.0,Laura Gomez,29.0,Female,Spanish,Airbnb,Spain,Barcelona
-57,2024-05-10,2024-05-18,8.0,Park Min Woo,27.0,Male,South Korean,Hostel,South Korea,Seoul
-58,2024-06-20,2024-06-27,7.0,Michael Chen,26.0,Male,Chinese,Hotel,USA,Los Angeles
-59,2024-07-15,2024-07-23,8.0,Sofia Rossi,33.0,Female,Italian,Airbnb,Italy,Rome
-60,2022-07-12,2022-07-18,6.0,Rachel Sanders,35.0,Female,American,Hotel,France,Paris
-61,2022-09-03,2022-09-10,7.0,Kenji Nakamura,28.0,Male,Japanese,Hostel,Japan,Tokyo
-62,2023-01-07,2023-01-16,9.0,Emily Watson,29.0,Female,British,Vacation rental,South Africa,Cape Town
-63,2023-06-23,2023-06-29,6.0,David Lee,43.0,Male,Australian,Hotel,Australia,Sydney
-64,2023-08-18,2023-08-25,7.0,Ana Rodriguez,31.0,Female,Spanish,Vacation rental,Spain,Barcelona
-65,2024-02-01,2024-02-08,7.0,Tom Wilson,27.0,Male,American,Resort,Indonesia,Bali
-66,2024-05-06,2024-05-12,6.0,Olivia Green,39.0,Female,French,Hotel,France,Paris
-67,2024-07-20,2024-07-26,6.0,James Chen,25.0,Male,American,Vacation rental,USA,New York
-68,2024-09-08,2024-09-16,8.0,Lila Patel,33.0,Female,Indian,Hostel,Thailand,Bangkok
-69,2025-02-14,2025-02-20,6.0,Marco Rossi,41.0,Male,Italian,Hotel,Italy,Rome
-70,2025-05-21,2025-05-29,8.0,Sarah Brown,37.0,Female,British,Resort,Indonesia,Bali
-72,2022-08-05,2022-08-12,7.0,Sarah Lee,35.0,Female,South Korean,Resort,Indonesia,Bali
-73,2023-01-01,2023-01-09,8.0,Alex Kim,29.0,Male,American,Hotel,Japan,Tokyo
-74,2023-04-15,2023-04-22,7.0,Maria Hernandez,42.0,Female,Mexican,Resort,Mexico,Cancun
-75,2023-06-07,2023-06-14,7.0,John Smith,46.0,Male,British,Hotel,France,Paris
-76,2023-09-01,2023-09-10,9.0,Mark Johnson,31.0,Male,South African,Guesthouse,South Africa,Cape Town
-77,2023-11-12,2023-11-19,7.0,Amanda Chen,25.0,Female,Taiwanese,Resort,Indonesia,Bali
-78,2024-02-05,2024-02-12,7.0,David Lee,38.0,Male,Australian,Hotel,Australia,Sydney
-79,2024-05-15,2024-05-22,7.0,Nana Kwon,27.0,Female,Korean,Hotel,Thailand,Bangkok
-80,2024-08-20,2024-08-27,7.0,Tom Hanks,60.0,Male,American,Hotel,USA,New York
-81,2025-01-01,2025-01-08,7.0,Emma Watson,32.0,Female,British,Resort,Thailand,Phuket
-82,2025-04-15,2025-04-22,7.0,James Kim,41.0,Male,American,Hotel,Italy,Rome
-83,2021-06-15,2021-06-20,6.0,John Smith,35.0,Male,American,Hotel,France,Paris
-84,2021-07-01,2021-07-10,10.0,Sarah Lee,28.0,Female,Korean,Airbnb,Japan,Tokyo
-85,2021-08-10,2021-08-20,11.0,Maria Garcia,42.0,Female,Spanish,Resort,Indonesia,Bali
-86,2021-09-01,2021-09-10,9.0,David Lee,45.0,Male,Australian,Hotel,Australia,Sydney
-87,2021-10-15,2021-10-20,6.0,Emily Davis,31.0,Female,American,Airbnb,USA,New York
-88,2021-11-20,2021-11-30,11.0,James Wilson,29.0,Male,British,Hostel,UK,London
-89,2022-01-01,2022-01-08,8.0,Fatima Ahmed,24.0,Female,Emirati,Hotel,United Arab Emirates,Dubai
-90,2022-02-14,2022-02-20,7.0,Liam Nguyen,26.0,Male,Vietnamese,Airbnb,Thailand,Bangkok
-91,2022-03-10,2022-03-20,11.0,Giulia Rossi,30.0,Female,Italian,Hostel,Italy,Rome
-92,2022-04-15,2022-04-25,11.0,Putra Wijaya,33.0,Male,Indonesian,Villa,Indonesia,Bali
-93,2022-05-01,2022-05-10,10.0,Kim Min-ji,27.0,Female,Korean,Hotel,South Korea,Seoul
-94,2022-06-15,2022-06-20,5.0,John Smith,35.0,Male,American,Hotel,France,Paris
-95,2022-09-01,2022-09-10,9.0,Emily Johnson,28.0,Female,Canadian,Airbnb,Japan,Tokyo
-96,2022-11-23,2022-12-02,9.0,David Lee,45.0,Male,South Korean,Hostel,Australia,Sydney
-97,2023-02-14,2023-02-19,5.0,Sarah Brown,37.0,Female,United Kingdom,Hotel,UK,London
-98,2023-05-08,2023-05-14,6.0,Michael Wong,50.0,Male,Chinese,Airbnb,USA,New York
-99,2023-08-20,2023-08-27,7.0,Jessica Chen,31.0,Female,Taiwanese,Hotel,Italy,Rome
-100,2023-11-12,2023-11-20,8.0,Ken Tanaka,42.0,Male,Japanese,Hostel,Thailand,Bangkok
-101,2024-01-06,2024-01-14,8.0,Maria Garcia,27.0,Female,Spanish,Airbnb,South Africa,Cape Town
-102,2024-04-03,2024-04-10,7.0,Rodrigo Oliveira,33.0,Male,Brazilian,Hotel,Brazil,Rio de Janeiro
-103,2024-07-22,2024-07-28,6.0,Olivia Kim,29.0,Female,South Korean,Villa,Indonesia,Bali
-104,2024-10-10,2024-10-17,7.0,Robert Mueller,41.0,Male,German,Hotel,Netherlands,Amsterdam
-105,2022-05-15,2022-05-20,5.0,John Smith,35.0,Male,American,Hotel,France,Paris
-106,2022-09-01,2022-09-10,9.0,Sarah Lee,28.0,Female,South Korean,Airbnb,Japan,Tokyo
-107,2022-06-20,2022-06-25,5.0,Michael Wong,42.0,Male,Hong Kong,Hotel,USA,New York
-108,2022-08-12,2022-08-20,8.0,Lisa Chen,30.0,Female,Taiwanese,Resort,Indonesia,Bali
-109,2022-07-01,2022-07-10,9.0,David Kim,26.0,Male,Canadian,Hostel,Australia,Sydney
-110,2022-06-10,2022-06-15,5.0,Emily Wong,38.0,Female,United Kingdom,Hotel,UK,London
-111,2022-09-05,2022-09-12,7.0,Mark Tan,45.0,Male,Singaporian,Villa,Thailand,Phuket
-112,2022-05-01,2022-05-08,7.0,Emma Lee,31.0,Female,Italian,Hotel,Italy,Rome
-113,2022-07-15,2022-07-22,7.0,George Chen,27.0,Male,Greece,Airbnb,Greece,Santorini
-114,2022-08-25,2022-08-30,5.0,Sophia Kim,29.0,Female,Emirati,Hotel,United Arab Emirates,Dubai
-115,2022-09-10,2022-09-15,5.0,Alex Ng,33.0,Male,Cambodian,Hostel,Cambodia,Phnom Penh
-116,2022-02-05,2022-02-14,9.0,Alice Smith,32.0,Female,American,Hotel,Japan,Tokyo
-117,2022-03-15,2022-03-22,7.0,Bob Johnson,47.0,Male,Canadian,Hotel,France,Paris
-118,2022-05-01,2022-05-12,11.0,Cindy Chen,26.0,Female,Chinese,Airbnb,Australia,Sydney
-119,2022-06-10,2022-06-17,7.0,David Lee,38.0,Male,Korean,Hotel,Italy,Rome
-120,2022-07-20,2022-07-30,10.0,Emily Kim,29.0,Female,Korean,Hostel,Indonesia,Bali
-121,2022-08-08,2022-08-16,8.0,Frank Li,41.0,Male,American,Hotel,Mexico,Cancun
-122,2022-09-20,2022-09-30,10.0,Gina Lee,35.0,Female,Korean,Airbnb,Greece,Athens
-123,2022-10-05,2022-10-13,8.0,Henry Kim,24.0,Male,Korean,Hotel,Japan,Tokyo
-124,2022-11-11,2022-11-21,10.0,Isabella Chen,30.0,Female,Chinese,Airbnb,Australia,Sydney
-125,2022-12-24,2023-01-01,8.0,Jack Smith,28.0,Male,American,Hostel,France,Paris
-126,2023-02-10,2023-02-18,8.0,Katie Johnson,33.0,Female,Canadian,Hotel,Indonesia,Bali
-128,2023-05-01,2023-05-07,6.0,John Doe,35.0,Male,American,Hotel,France,Paris
-129,2023-05-15,2023-05-22,7.0,Jane Smith,28.0,Female,British,Airbnb,Japan,Tokyo
-130,2023-06-01,2023-06-10,9.0,Michael Johnson,45.0,Male,South African,Hostel,South Africa,Cape Town
-131,2023-06-15,2023-06-21,6.0,Sarah Lee,31.0,Female,Australian,Hotel,Australia,Sydney
-132,2023-07-01,2023-07-08,7.0,David Kim,42.0,Male,Korean,Airbnb,Italy,Rome
-133,2023-07-15,2023-07-22,7.0,Emily Davis,27.0,Female,American,Hotel,USA,New York City
-134,2023-08-01,2023-08-10,9.0,Jose Perez,37.0,Male,Brazilian,Hostel,Brazil,Rio de Janeiro
-135,2023-08-15,2023-08-21,6.0,Emma Wilson,29.0,Female,Canadian,Hotel,Canada,Vancouver
-136,2023-09-01,2023-09-08,7.0,Ryan Chen,34.0,Male,Chinese,Hostel,Thailand,Bangkok
-137,2023-09-15,2023-09-22,7.0,Sofia Rodriguez,25.0,Female,Spanish,Airbnb,Spain,Barcelona
-138,2023-10-01,2023-10-08,7.0,William Brown,39.0,Male,New Zealander,Hotel,New Zealand,Auckland
+,start date,end date,duration (days),traveler name,traveler age,traveler gender,traveler nationality,accommodation type,destination country,destination place,start month
+0,2023-05-01,2023-05-08,7.0,John Smith,35.0,Male,American,Hotel,UK,London,May
+1,2023-06-15,2023-06-20,5.0,Jane Doe,28.0,Female,Canadian,Resort,Thailand,Phuket,June
+2,2023-07-01,2023-07-08,7.0,David Lee,45.0,Male,Korean,Villa,Indonesia,Bali,July
+3,2023-08-15,2023-08-29,14.0,Sarah Johnson,29.0,Female,British,Hotel,USA,New York,August
+4,2023-09-10,2023-09-17,7.0,Kim Nguyen,26.0,Female,Vietnamese,Airbnb,Japan,Tokyo,September
+5,2023-10-05,2023-10-10,5.0,Michael Brown,42.0,Male,American,Hotel,France,Paris,October
+6,2023-11-20,2023-11-30,10.0,Emily Davis,33.0,Female,Australian,Hostel,Australia,Sydney,November
+7,2024-01-05,2024-01-12,7.0,Lucas Santos,25.0,Male,Brazilian,Airbnb,Brazil,Rio de Janeiro,January
+8,2024-02-14,2024-02-21,7.0,Laura Janssen,31.0,Female,Dutch,Hotel,Netherlands,Amsterdam,February
+9,2024-03-10,2024-03-17,7.0,Mohammed Ali,39.0,Male,Emirati,Resort,United Arab Emirates,Dubai,March
+10,2024-04-01,2024-04-08,7.0,Ana Hernandez,27.0,Female,Mexican,Hotel,Mexico,Cancun,April
+11,2024-05-15,2024-05-22,7.0,Carlos Garcia,36.0,Male,Spanish,Airbnb,Spain,Barcelona,May
+12,2024-06-10,2024-06-18,8.0,Lily Wong,29.0,Female,Chinese,Resort,Hawaii,Honolulu,June
+13,2024-07-01,2024-07-10,9.0,Hans Mueller,48.0,Male,German,Hotel,Germany,Berlin,July
+14,2024-08-20,2024-08-27,7.0,Fatima Khouri,26.0,Female,Moroccan,Riad,Morocco,Marrakech,August
+15,2024-09-05,2024-09-12,7.0,James MacKenzie,32.0,Male,Scottish,Hotel,Scotland,Edinburgh,September
+16,2023-09-01,2023-09-10,9.0,Sarah Johnson,30.0,Female,American,Hotel,France,Paris,September
+17,2023-08-15,2023-08-25,10.0,Michael Chang,28.0,Male,Chinese,Resort,Indonesia,Bali,August
+18,2023-07-22,2023-07-28,6.0,Olivia Rodriguez,35.0,Female,British,Hotel,UK,London,July
+19,2023-10-05,2023-10-15,10.0,Kenji Nakamura,45.0,Male,Japanese,Hotel,Japan,Tokyo,October
+20,2023-11-20,2023-11-25,5.0,Emily Lee,27.0,Female,American,Airbnb,USA,New York,November
+21,2023-12-05,2023-12-12,7.0,James Wilson,32.0,Male,Australian,Hotel,Australia,Sydney,December
+22,2023-11-01,2023-11-08,7.0,Sofia Russo,29.0,Female,Italian,Airbnb,Italy,Rome,November
+23,2023-09-15,2023-09-23,8.0,Raj Patel,40.0,Male,Indian,Hostel,Thailand,Bangkok,September
+24,2023-12-22,2023-12-28,6.0,Lily Nguyen,24.0,Female,Vietnamese,Hotel,France,Paris,December
+25,2023-08-01,2023-08-10,9.0,David Kim,34.0,Male,Korean,Resort,Hawaii,Hawaii,August
+26,2023-10-20,2023-10-28,8.0,Maria Garcia,31.0,Female,Spanish,Hotel,Spain,Barcelona,October
+27,2022-05-10,2022-05-18,8.0,Alice Smith,30.0,Female,American,Hotel,Japan,Japan,May
+28,2022-06-15,2022-06-22,7.0,Bob Johnson,45.0,Male,Canadian,Hostel,Thailand,Thailand,June
+29,2022-07-02,2022-07-11,9.0,Charlie Lee,25.0,Male,Korean,Airbnb,France,France,July
+30,2022-08-20,2022-09-02,13.0,Emma Davis,28.0,Female,British,Hotel,Australia,Australia,August
+31,2022-09-05,2022-09-14,9.0,Olivia Martin,33.0,Female,Australian,Hostel,Brazil,Brazil,September
+32,2022-10-12,2022-10-20,8.0,Harry Wilson,20.0,Male,American,Airbnb,Greece,Greece,October
+33,2022-11-08,2022-11-15,7.0,Sophia Lee,37.0,Female,Canadian,Hotel,Egypt,Egypt,November
+34,2023-01-05,2023-01-15,10.0,James Brown,42.0,Male,British,Airbnb,Mexico,Mexico,January
+35,2023-02-14,2023-02-20,6.0,Mia Johnson,31.0,Female,American,Hostel,Italy,Italy,February
+36,2023-03-23,2023-03-31,8.0,William Davis,27.0,Male,Korean,Hotel,Spain,Spain,March
+37,2023-04-19,2023-04-26,7.0,Amelia Brown,38.0,Female,Australian,Airbnb,Canada,Canada,April
+38,2022-06-12,2022-06-19,7.0,Mia Johnson,25.0,Female,American,Hotel,France,Paris,June
+39,2023-01-02,2023-01-09,7.0,Adam Lee,33.0,Male,Canadian,Airbnb,Australia,Sydney,January
+40,2022-12-10,2022-12-18,8.0,Sarah Wong,28.0,Female,Chinese,Hostel,Japan,Tokyo,December
+41,2023-07-01,2023-07-08,7.0,John Smith,45.0,Male,American,Resort,Mexico,Cancun,July
+42,2022-11-20,2022-11-27,7.0,Maria Silva,30.0,Female,Brazilian,Hotel,Brazil,Rio de Janeiro,November
+43,2023-03-05,2023-03-12,7.0,Peter Brown,55.0,Male,British,Airbnb,UK,London,March
+44,2023-08-18,2023-08-25,7.0,Emma Garcia,27.0,Female,Spanish,Hostel,Spain,Barcelona,August
+45,2022-09-15,2022-09-22,7.0,Michael Davis,41.0,Male,American,Hotel,USA,New York City,September
+46,2023-05-01,2023-05-07,6.0,Nina Patel,29.0,Female,Indian,Airbnb,Thailand,Bangkok,May
+47,2022-07-10,2022-07-17,7.0,Kevin Kim,24.0,Male,Korean,Hostel,Canada,Vancouver,July
+48,2023-06-20,2023-06-28,8.0,Laura van den Berg,31.0,Female,Dutch,Hotel,Netherlands,Amsterdam,June
+49,2023-08-15,2023-08-22,7.0,Jennifer Nguyen,31.0,Female,Canadian,Hotel,France,Paris,August
+50,2023-10-10,2023-10-20,10.0,David Kim,25.0,Male,American,Hostel,Japan,Tokyo,October
+51,2023-11-05,2023-11-12,7.0,Rachel Lee,27.0,Female,South Korean,Airbnb,Australia,Sydney,November
+52,2023-12-24,2023-12-31,7.0,Jessica Wong,28.0,Female,Canadian,Hotel,USA,New York,December
+53,2024-01-15,2024-01-24,9.0,Felipe Almeida,30.0,Male,Brazilian,Airbnb,Brazil,Rio de Janeiro,January
+54,2024-02-01,2024-02-09,8.0,Nisa Patel,23.0,Female,Indian,Hostel,Thailand,Bangkok,February
+55,2024-03-15,2024-03-23,8.0,Ben Smith,35.0,Male,British,Hotel,UK,London,March
+56,2024-04-05,2024-04-13,8.0,Laura Gomez,29.0,Female,Spanish,Airbnb,Spain,Barcelona,April
+57,2024-05-10,2024-05-18,8.0,Park Min Woo,27.0,Male,South Korean,Hostel,South Korea,Seoul,May
+58,2024-06-20,2024-06-27,7.0,Michael Chen,26.0,Male,Chinese,Hotel,USA,Los Angeles,June
+59,2024-07-15,2024-07-23,8.0,Sofia Rossi,33.0,Female,Italian,Airbnb,Italy,Rome,July
+60,2022-07-12,2022-07-18,6.0,Rachel Sanders,35.0,Female,American,Hotel,France,Paris,July
+61,2022-09-03,2022-09-10,7.0,Kenji Nakamura,28.0,Male,Japanese,Hostel,Japan,Tokyo,September
+62,2023-01-07,2023-01-16,9.0,Emily Watson,29.0,Female,British,Vacation rental,South Africa,Cape Town,January
+63,2023-06-23,2023-06-29,6.0,David Lee,43.0,Male,Australian,Hotel,Australia,Sydney,June
+64,2023-08-18,2023-08-25,7.0,Ana Rodriguez,31.0,Female,Spanish,Vacation rental,Spain,Barcelona,August
+65,2024-02-01,2024-02-08,7.0,Tom Wilson,27.0,Male,American,Resort,Indonesia,Bali,February
+66,2024-05-06,2024-05-12,6.0,Olivia Green,39.0,Female,French,Hotel,France,Paris,May
+67,2024-07-20,2024-07-26,6.0,James Chen,25.0,Male,American,Vacation rental,USA,New York,July
+68,2024-09-08,2024-09-16,8.0,Lila Patel,33.0,Female,Indian,Hostel,Thailand,Bangkok,September
+69,2025-02-14,2025-02-20,6.0,Marco Rossi,41.0,Male,Italian,Hotel,Italy,Rome,February
+70,2025-05-21,2025-05-29,8.0,Sarah Brown,37.0,Female,British,Resort,Indonesia,Bali,May
+72,2022-08-05,2022-08-12,7.0,Sarah Lee,35.0,Female,South Korean,Resort,Indonesia,Bali,August
+73,2023-01-01,2023-01-09,8.0,Alex Kim,29.0,Male,American,Hotel,Japan,Tokyo,January
+74,2023-04-15,2023-04-22,7.0,Maria Hernandez,42.0,Female,Mexican,Resort,Mexico,Cancun,April
+75,2023-06-07,2023-06-14,7.0,John Smith,46.0,Male,British,Hotel,France,Paris,June
+76,2023-09-01,2023-09-10,9.0,Mark Johnson,31.0,Male,South African,Guesthouse,South Africa,Cape Town,September
+77,2023-11-12,2023-11-19,7.0,Amanda Chen,25.0,Female,Taiwanese,Resort,Indonesia,Bali,November
+78,2024-02-05,2024-02-12,7.0,David Lee,38.0,Male,Australian,Hotel,Australia,Sydney,February
+79,2024-05-15,2024-05-22,7.0,Nana Kwon,27.0,Female,Korean,Hotel,Thailand,Bangkok,May
+80,2024-08-20,2024-08-27,7.0,Tom Hanks,60.0,Male,American,Hotel,USA,New York,August
+81,2025-01-01,2025-01-08,7.0,Emma Watson,32.0,Female,British,Resort,Thailand,Phuket,January
+82,2025-04-15,2025-04-22,7.0,James Kim,41.0,Male,American,Hotel,Italy,Rome,April
+83,2021-06-15,2021-06-20,6.0,John Smith,35.0,Male,American,Hotel,France,Paris,June
+84,2021-07-01,2021-07-10,10.0,Sarah Lee,28.0,Female,Korean,Airbnb,Japan,Tokyo,July
+85,2021-08-10,2021-08-20,11.0,Maria Garcia,42.0,Female,Spanish,Resort,Indonesia,Bali,August
+86,2021-09-01,2021-09-10,9.0,David Lee,45.0,Male,Australian,Hotel,Australia,Sydney,September
+87,2021-10-15,2021-10-20,6.0,Emily Davis,31.0,Female,American,Airbnb,USA,New York,October
+88,2021-11-20,2021-11-30,11.0,James Wilson,29.0,Male,British,Hostel,UK,London,November
+89,2022-01-01,2022-01-08,8.0,Fatima Ahmed,24.0,Female,Emirati,Hotel,United Arab Emirates,Dubai,January
+90,2022-02-14,2022-02-20,7.0,Liam Nguyen,26.0,Male,Vietnamese,Airbnb,Thailand,Bangkok,February
+91,2022-03-10,2022-03-20,11.0,Giulia Rossi,30.0,Female,Italian,Hostel,Italy,Rome,March
+92,2022-04-15,2022-04-25,11.0,Putra Wijaya,33.0,Male,Indonesian,Villa,Indonesia,Bali,April
+93,2022-05-01,2022-05-10,10.0,Kim Min-ji,27.0,Female,Korean,Hotel,South Korea,Seoul,May
+94,2022-06-15,2022-06-20,5.0,John Smith,35.0,Male,American,Hotel,France,Paris,June
+95,2022-09-01,2022-09-10,9.0,Emily Johnson,28.0,Female,Canadian,Airbnb,Japan,Tokyo,September
+96,2022-11-23,2022-12-02,9.0,David Lee,45.0,Male,South Korean,Hostel,Australia,Sydney,November
+97,2023-02-14,2023-02-19,5.0,Sarah Brown,37.0,Female,British,Hotel,UK,London,February
+98,2023-05-08,2023-05-14,6.0,Michael Wong,50.0,Male,Chinese,Airbnb,USA,New York,May
+99,2023-08-20,2023-08-27,7.0,Jessica Chen,31.0,Female,Taiwanese,Hotel,Italy,Rome,August
+100,2023-11-12,2023-11-20,8.0,Ken Tanaka,42.0,Male,Japanese,Hostel,Thailand,Bangkok,November
+101,2024-01-06,2024-01-14,8.0,Maria Garcia,27.0,Female,Spanish,Airbnb,South Africa,Cape Town,January
+102,2024-04-03,2024-04-10,7.0,Rodrigo Oliveira,33.0,Male,Brazilian,Hotel,Brazil,Rio de Janeiro,April
+103,2024-07-22,2024-07-28,6.0,Olivia Kim,29.0,Female,South Korean,Villa,Indonesia,Bali,July
+104,2024-10-10,2024-10-17,7.0,Robert Mueller,41.0,Male,German,Hotel,Netherlands,Amsterdam,October
+105,2022-05-15,2022-05-20,5.0,John Smith,35.0,Male,American,Hotel,France,Paris,May
+106,2022-09-01,2022-09-10,9.0,Sarah Lee,28.0,Female,South Korean,Airbnb,Japan,Tokyo,September
+107,2022-06-20,2022-06-25,5.0,Michael Wong,42.0,Male,Hong Kong,Hotel,USA,New York,June
+108,2022-08-12,2022-08-20,8.0,Lisa Chen,30.0,Female,Taiwanese,Resort,Indonesia,Bali,August
+109,2022-07-01,2022-07-10,9.0,David Kim,26.0,Male,Canadian,Hostel,Australia,Sydney,July
+110,2022-06-10,2022-06-15,5.0,Emily Wong,38.0,Female,United Kingdom,Hotel,UK,London,June
+111,2022-09-05,2022-09-12,7.0,Mark Tan,45.0,Male,Singaporian,Villa,Thailand,Phuket,September
+112,2022-05-01,2022-05-08,7.0,Emma Lee,31.0,Female,Italian,Hotel,Italy,Rome,May
+113,2022-07-15,2022-07-22,7.0,George Chen,27.0,Male,Greece,Airbnb,Greece,Santorini,July
+114,2022-08-25,2022-08-30,5.0,Sophia Kim,29.0,Female,Emirati,Hotel,United Arab Emirates,Dubai,August
+115,2022-09-10,2022-09-15,5.0,Alex Ng,33.0,Male,Cambodian,Hostel,Cambodia,Phnom Penh,September
+116,2022-02-05,2022-02-14,9.0,Alice Smith,32.0,Female,American,Hotel,Japan,Tokyo,February
+117,2022-03-15,2022-03-22,7.0,Bob Johnson,47.0,Male,Canadian,Hotel,France,Paris,March
+118,2022-05-01,2022-05-12,11.0,Cindy Chen,26.0,Female,Chinese,Airbnb,Australia,Sydney,May
+119,2022-06-10,2022-06-17,7.0,David Lee,38.0,Male,Korean,Hotel,Italy,Rome,June
+120,2022-07-20,2022-07-30,10.0,Emily Kim,29.0,Female,Korean,Hostel,Indonesia,Bali,July
+121,2022-08-08,2022-08-16,8.0,Frank Li,41.0,Male,American,Hotel,Mexico,Cancun,August
+122,2022-09-20,2022-09-30,10.0,Gina Lee,35.0,Female,Korean,Airbnb,Greece,Athens,September
+123,2022-10-05,2022-10-13,8.0,Henry Kim,24.0,Male,Korean,Hotel,Japan,Tokyo,October
+124,2022-11-11,2022-11-21,10.0,Isabella Chen,30.0,Female,Chinese,Airbnb,Australia,Sydney,November
+125,2022-12-24,2023-01-01,8.0,Jack Smith,28.0,Male,American,Hostel,France,Paris,December
+126,2023-02-10,2023-02-18,8.0,Katie Johnson,33.0,Female,Canadian,Hotel,Indonesia,Bali,February
+128,2023-05-01,2023-05-07,6.0,John Doe,35.0,Male,American,Hotel,France,Paris,May
+129,2023-05-15,2023-05-22,7.0,Jane Smith,28.0,Female,British,Airbnb,Japan,Tokyo,May
+130,2023-06-01,2023-06-10,9.0,Michael Johnson,45.0,Male,South African,Hostel,South Africa,Cape Town,June
+131,2023-06-15,2023-06-21,6.0,Sarah Lee,31.0,Female,Australian,Hotel,Australia,Sydney,June
+132,2023-07-01,2023-07-08,7.0,David Kim,42.0,Male,Korean,Airbnb,Italy,Rome,July
+133,2023-07-15,2023-07-22,7.0,Emily Davis,27.0,Female,American,Hotel,USA,New York City,July
+134,2023-08-01,2023-08-10,9.0,Jose Perez,37.0,Male,Brazilian,Hostel,Brazil,Rio de Janeiro,August
+135,2023-08-15,2023-08-21,6.0,Emma Wilson,29.0,Female,Canadian,Hotel,Canada,Vancouver,August
+136,2023-09-01,2023-09-08,7.0,Ryan Chen,34.0,Male,Chinese,Hostel,Thailand,Bangkok,September
+137,2023-09-15,2023-09-22,7.0,Sofia Rodriguez,25.0,Female,Spanish,Airbnb,Spain,Barcelona,September
+138,2023-10-01,2023-10-08,7.0,William Brown,39.0,Male,New Zealander,Hotel,New Zealand,Auckland,October
